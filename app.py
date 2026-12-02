@@ -50,7 +50,7 @@ if submitted:
       st.warning('Для этих характеристик модель дала неположительную цену.')
 
 st.header('Анализ данных')
-data = pd.read_csv(folder / 'data' / 'cars_train.csv') 
+data = pd.read_csv(folder / 'cars_train.csv')
 data = data.drop_duplicates(subset=data.columns.drop('selling_price'))
 
 fig, ax = plt.subplots() 
